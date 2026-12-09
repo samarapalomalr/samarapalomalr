@@ -29,7 +29,7 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
 - 🏛️ IC PIBITI/CNPq: **Deep Learning** para classificar elementos em edificações históricas de Ouro Preto
 - 🤖 Interesses: **IA, Machine Learning, Engenharia de Dados e Desenvolvimento Web**
 - 🌎 Intercâmbio na **Colômbia** · 🇧🇷 Português · 🇺🇸 Inglês · 🇪🇸 Espanhol
-- ⚡ Curiosidade: adoro projetos com interação por **gestos via webcam** ✋
+  
 
 <br clear="right"/>
 

@@ -85,7 +85,7 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
 | 🎬 **[Movie Recommender](https://github.com/samarapalomalr/movierecommender)** | Recomendação de filmes com KNN (filtragem colaborativa) no MovieLens | Python · Scikit-learn · Streamlit |
 | 🚀 **[Spaceship Titanic](https://github.com/samarapalomalr/SpaceShipTitanic)** | Solução para a competição do Kaggle, do pré-processamento ao modelo | Python · Pandas · Scikit-learn |
 | 🏗️ **[Modern Data Platform](https://github.com/samarapalomalr/modern-data-platform-pipeline)** | Pipeline de dados ponta a ponta: ingestão em camadas, API e dashboard | Python · NumPy · ML |
-| 🛡️ **ModeraAI** | Moderador de conteúdo com IA | FastAPI · React · Gemini |
+| 🛡️ **[ModeraAI](https://github.com/samarapalomalr/ModeraAI)** | Moderador de conteúdo com IA | FastAPI · React · Gemini |
 | 📖 **PointRead** | Leitor de PDF que pronuncia o trecho apontado com a mão | JavaScript · Visão computacional |
 
 ---

@@ -20,7 +20,7 @@
 
 ## 👩🏽‍💻 Sobre mim
 
-<img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="coding"/>
+<img align="right" width="300" src="./avatar.svg" alt="Samara programando"/>
 
 Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** na **Universidade Federal de Ouro Preto (UFOP)**. Gosto de transformar ideias em software e dados em decisões. 💜
 
@@ -101,9 +101,6 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
   <img src="https://streak-stats.demolab.com?user=samarapalomalr&theme=tokyonight&hide_border=true&background=0d1117&ring=E100FF&fire=C77DFF&currStreakLabel=C77DFF&locale=pt_BR" />
 </p>
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=samarapalomalr&bg_color=0d1117&color=c77dff&line=e100ff&point=ffffff&area=true&hide_border=true" />
-</p>
 
 ---
 

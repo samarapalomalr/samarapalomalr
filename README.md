@@ -39,7 +39,7 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
 
 <p align="center"><b>Linguagens</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css,latex&perline=7" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts,dart,html,css,latex&perline=10" />
 </p>
 
 <p align="center"><b>IA · Dados</b></p>
@@ -56,7 +56,7 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
 
 <p align="center"><b>Web · Backend</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,fastapi,django,nodejs&perline=7" />
+  <img src="https://skillicons.dev/icons?i=react,flutter,fastapi,django,nodejs&perline=7" />
 </p>
 
 <p align="center"><b>Ferramentas</b></p>
@@ -68,25 +68,71 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
 
 ## 🚀 Projetos em destaque
 
-<p align="center">
-  <a href="https://github.com/samarapalomalr/movierecommender">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=samarapalomalr&repo=movierecommender&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=c77dff&icon_color=e100ff" />
-  </a>
-  <a href="https://github.com/samarapalomalr/SpaceShipTitanic">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=samarapalomalr&repo=SpaceShipTitanic&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=c77dff&icon_color=e100ff" />
-  </a>
-  <a href="https://github.com/samarapalomalr/modern-data-platform-pipeline">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=samarapalomalr&repo=modern-data-platform-pipeline&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=c77dff&icon_color=e100ff" />
-  </a>
-</p>
-
-| Projeto | Descrição | Stack |
-|---|---|---|
-| 🎬 **[Movie Recommender](https://github.com/samarapalomalr/movierecommender)** | Recomendação de filmes com KNN (filtragem colaborativa) no MovieLens | Python · Scikit-learn · Streamlit |
-| 🚀 **[Spaceship Titanic](https://github.com/samarapalomalr/SpaceShipTitanic)** | Solução para a competição do Kaggle, do pré-processamento ao modelo | Python · Pandas · Scikit-learn |
-| 🏗️ **[Modern Data Platform](https://github.com/samarapalomalr/modern-data-platform-pipeline)** | Pipeline de dados ponta a ponta: ingestão em camadas, API e dashboard | Python · NumPy · ML |
-| 🛡️ **[ModeraAI](https://github.com/samarapalomalr/ModeraAI)** | Moderador de conteúdo com IA | FastAPI · React · Gemini |
-| 📖 **PointRead** | Leitor de PDF que pronuncia o trecho apontado com a mão | JavaScript · Visão computacional |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/samarapalomalr/todoapp-tarefas">
+        <img src="https://data-ai-portfolio-425i.vercel.app/images/todoapp-poster.jpg" alt="TodoApp Tarefas" width="100%"/>
+      </a>
+      <h3>✅ <a href="https://github.com/samarapalomalr/todoapp-tarefas">TodoApp Tarefas</a></h3>
+      App de tarefas para Android com <b>IA no próprio celular</b>: um Naive Bayes aprende com o seu histórico e estima a chance de você concluir cada tarefa. Calendário, metas, painel de progresso e tema escuro.
+      <br/><br/>
+      <code>Flutter</code> <code>Dart</code> <code>SQLite</code> <code>Naive Bayes</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/samarapalomalr/ModeraAI">
+        <img src="https://data-ai-portfolio-425i.vercel.app/images/moderaai-poster.jpg" alt="ModeraAI" width="100%"/>
+      </a>
+      <h3>🛡️ <a href="https://github.com/samarapalomalr/ModeraAI">ModeraAI</a></h3>
+      Auditor de conteúdo com <b>IA multimodal</b>: cole o link de um post e receba um laudo com nível de risco, índice de toxicidade e comentários ofensivos em destaque, exportável em PDF.
+      <br/><br/>
+      <code>React</code> <code>FastAPI</code> <code>Gemini</code> <code>Apify</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/samarapalomalr/patrimonio-ia">
+        <img src="https://data-ai-portfolio-425i.vercel.app/images/patrimonio-poster.jpg" alt="IA Patrimônio" width="100%"/>
+      </a>
+      <h3>🏛️ <a href="https://github.com/samarapalomalr/patrimonio-ia">IA Patrimônio</a></h3>
+      Iniciação Científica PIBITI/CNPq: app que reconhece elementos de edificações históricas de Ouro Preto pela câmera. <b>94,2% de acerto</b> nos testes de campo, com modelos de Deep Learning embarcados.
+      <br/><br/>
+      <code>Flutter</code> <code>TensorFlow Lite</code> <code>Edge Impulse</code> <code>Deep Learning</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/samarapalomalr/planejador-academico">
+        <img src="https://data-ai-portfolio-425i.vercel.app/images/planejador-poster.jpg" alt="Planejador Acadêmico" width="100%"/>
+      </a>
+      <h3>📅 <a href="https://github.com/samarapalomalr/planejador-academico">Planejador Acadêmico</a></h3>
+      Sistema web feito em equipe (Scrum) para montar a grade do semestre sem choque de horários e respeitando pré-requisitos, com progresso do curso e importação do histórico em PDF.
+      <br/><br/>
+      <code>React</code> <code>TypeScript</code> <code>C++ / Crow</code> <code>Firebase</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/samarapalomalr/movierecommender">
+        <img src="https://data-ai-portfolio-425i.vercel.app/images/movie-poster.jpg" alt="Movie Recommendation System" width="100%"/>
+      </a>
+      <h3>🎬 <a href="https://github.com/samarapalomalr/movierecommender">Movie Recommendation System</a></h3>
+      Recomendação de filmes com <b>filtragem colaborativa</b> (User-KNN e Item-KNN) no MovieLens, com explicações e pôsteres via TMDB. O User-KNN acerta <b>66% mais</b> que o baseline.
+      <br/><br/>
+      <code>Python</code> <code>SciPy</code> <code>Pandas</code> <code>Streamlit</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📂 Outros projetos</h3>
+      <ul>
+        <li>🎮 <a href="https://github.com/samarapalomalr/termo-java"><b>TERMO em Java</b></a>: o Wordle em português, feito em Java Swing</li>
+        <li>🚀 <a href="https://github.com/samarapalomalr/SpaceShipTitanic"><b>Spaceship Titanic</b></a>: solução para a competição do Kaggle</li>
+        <li>🏗️ <a href="https://github.com/samarapalomalr/modern-data-platform-pipeline"><b>Modern Data Platform</b></a>: pipeline de dados ponta a ponta</li>
+        <li>📖 <b>PointRead</b>: leitor de PDF que pronuncia o trecho apontado com a mão</li>
+      </ul>
+      <p align="center">
+        <a href="https://data-ai-portfolio-425i.vercel.app"><img src="https://img.shields.io/badge/Ver_todos_no_portf%C3%B3lio-7F00FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -111,3 +157,5 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E100FF,50:B13CFF,100:7F00FF&height=120&section=footer" width="100%"/>
+
+

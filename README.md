@@ -18,17 +18,17 @@
 
 ---
 
-## 👩🏽‍💻 Sobre mim
+## Sobre mim
 
 <img align="right" width="300" src="./avatar.svg" alt="Samara programando"/>
 
 Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** na **Universidade Federal de Ouro Preto (UFOP)**. Gosto de transformar ideias em software e dados em decisões. 💜
 
-- 🎓 Finalizando a graduação em **Ciência da Computação – UFOP**
-- 🧠 Pesquisa (IC – PIBIC/CNPq) em **Graph Neural Networks**: *oversquashing* e *graph rewiring*
-- 🏛️ IC PIBITI/CNPq: **Deep Learning** para classificar elementos em edificações históricas de Ouro Preto
-- 🤖 Interesses: **IA, Machine Learning, Engenharia de Dados e Desenvolvimento Web**
-- 🌎 Intercâmbio na **Colômbia** · 🇧🇷 Português · 🇺🇸 Inglês · 🇪🇸 Espanhol
+- Finalizando a graduação em **Ciência da Computação – UFOP**
+- Pesquisa (IC – PIBIC/CNPq) em **Graph Neural Networks**: *oversquashing* e *graph rewiring*
+- IC PIBITI/CNPq: **Deep Learning** para classificar elementos em edificações históricas de Ouro Preto
+- Interesses: **IA, Machine Learning, Engenharia de Dados e Desenvolvimento Web**
+- Intercâmbio na **Colômbia** · 🇧🇷 Português · 🇺🇸 Inglês · 🇪🇸 Espanhol
   
 
 <br clear="right"/>
@@ -66,7 +66,7 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
 
 ---
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 <table>
   <tr>
@@ -122,10 +122,10 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
     <td width="50%" valign="top">
       <h3>📂 Outros projetos</h3>
       <ul>
-        <li>🎮 <a href="https://github.com/samarapalomalr/termo-java"><b>TERMO em Java</b></a>: o Wordle em português, feito em Java Swing</li>
-        <li>🚀 <a href="https://github.com/samarapalomalr/SpaceShipTitanic"><b>Spaceship Titanic</b></a>: solução para a competição do Kaggle</li>
-        <li>🏗️ <a href="https://github.com/samarapalomalr/modern-data-platform-pipeline"><b>Modern Data Platform</b></a>: pipeline de dados ponta a ponta</li>
-        <li>📖 <b>PointRead</b>: leitor de PDF que pronuncia o trecho apontado com a mão</li>
+        <li><a href="https://github.com/samarapalomalr/termo-java"><b>TERMO em Java</b></a>: o Wordle em português, feito em Java Swing</li>
+        <li><a href="https://github.com/samarapalomalr/SpaceShipTitanic"><b>Spaceship Titanic</b></a>: solução para a competição do Kaggle</li>
+        <li><a href="https://github.com/samarapalomalr/modern-data-platform-pipeline"><b>Modern Data Platform</b></a>: pipeline de dados ponta a ponta</li>
+        <li><b>PointRead</b>: leitor de PDF que pronuncia o trecho apontado com a mão</li>
       </ul>
       <p align="center">
         <a href="https://data-ai-portfolio-425i.vercel.app"><img src="https://img.shields.io/badge/Ver_todos_no_portf%C3%B3lio-7F00FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>

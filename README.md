@@ -74,7 +74,7 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
       <a href="https://github.com/samarapalomalr/todoapp-tarefas">
         <img src="https://data-ai-portfolio-425i.vercel.app/images/todoapp-poster.jpg" alt="TodoApp Tarefas" width="100%"/>
       </a>
-      <h3>✅ <a href="https://github.com/samarapalomalr/todoapp-tarefas">TodoApp Tarefas</a></h3>
+      <h3><a href="https://github.com/samarapalomalr/todoapp-tarefas">TodoApp Tarefas</a></h3>
       App de tarefas para Android com <b>IA no próprio celular</b>: um Naive Bayes aprende com o seu histórico e estima a chance de você concluir cada tarefa. Calendário, metas, painel de progresso e tema escuro.
       <br/><br/>
       <code>Flutter</code> <code>Dart</code> <code>SQLite</code> <code>Naive Bayes</code>
@@ -83,7 +83,7 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
       <a href="https://github.com/samarapalomalr/ModeraAI">
         <img src="https://data-ai-portfolio-425i.vercel.app/images/moderaai-poster.jpg" alt="ModeraAI" width="100%"/>
       </a>
-      <h3>🛡️ <a href="https://github.com/samarapalomalr/ModeraAI">ModeraAI</a></h3>
+      <h3><a href="https://github.com/samarapalomalr/ModeraAI">ModeraAI</a></h3>
       Auditor de conteúdo com <b>IA multimodal</b>: cole o link de um post e receba um laudo com nível de risco, índice de toxicidade e comentários ofensivos em destaque, exportável em PDF.
       <br/><br/>
       <code>React</code> <code>FastAPI</code> <code>Gemini</code> <code>Apify</code>
@@ -94,7 +94,7 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
       <a href="https://github.com/samarapalomalr/patrimonio-ia">
         <img src="https://data-ai-portfolio-425i.vercel.app/images/patrimonio-poster.jpg" alt="IA Patrimônio" width="100%"/>
       </a>
-      <h3>🏛️ <a href="https://github.com/samarapalomalr/patrimonio-ia">IA Patrimônio</a></h3>
+      <h3><a href="https://github.com/samarapalomalr/patrimonio-ia">IA Patrimônio</a></h3>
       Iniciação Científica PIBITI/CNPq: app que reconhece elementos de edificações históricas de Ouro Preto pela câmera. <b>94,2% de acerto</b> nos testes de campo, com modelos de Deep Learning embarcados.
       <br/><br/>
       <code>Flutter</code> <code>TensorFlow Lite</code> <code>Edge Impulse</code> <code>Deep Learning</code>
@@ -103,7 +103,7 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
       <a href="https://github.com/samarapalomalr/planejador-academico">
         <img src="https://data-ai-portfolio-425i.vercel.app/images/planejador-poster.jpg" alt="Planejador Acadêmico" width="100%"/>
       </a>
-      <h3>📅 <a href="https://github.com/samarapalomalr/planejador-academico">Planejador Acadêmico</a></h3>
+      <h3><a href="https://github.com/samarapalomalr/planejador-academico">Planejador Acadêmico</a></h3>
       Sistema web feito em equipe (Scrum) para montar a grade do semestre sem choque de horários e respeitando pré-requisitos, com progresso do curso e importação do histórico em PDF.
       <br/><br/>
       <code>React</code> <code>TypeScript</code> <code>C++ / Crow</code> <code>Firebase</code>
@@ -114,7 +114,7 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
       <a href="https://github.com/samarapalomalr/movierecommender">
         <img src="https://data-ai-portfolio-425i.vercel.app/images/movie-poster.jpg" alt="Movie Recommendation System" width="100%"/>
       </a>
-      <h3>🎬 <a href="https://github.com/samarapalomalr/movierecommender">Movie Recommendation System</a></h3>
+      <h3><a href="https://github.com/samarapalomalr/movierecommender">Movie Recommendation System</a></h3>
       Recomendação de filmes com <b>filtragem colaborativa</b> (User-KNN e Item-KNN) no MovieLens, com explicações e pôsteres via TMDB. O User-KNN acerta <b>66% mais</b> que o baseline.
       <br/><br/>
       <code>Python</code> <code>SciPy</code> <code>Pandas</code> <code>Streamlit</code>
@@ -151,10 +151,6 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
 ---
 
 <h1 align="center">👾 👩🏽‍💻 👾</h1>
-
-<p align="center">
-  <i>"Dados contam histórias, e eu escrevo o código que as revela."</i> 💜
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E100FF,50:B13CFF,100:7F00FF&height=120&section=footer" width="100%"/>
 

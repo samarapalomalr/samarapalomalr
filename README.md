@@ -71,61 +71,77 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/samarapalomalr/todoapp-tarefas">
-        <img src="https://data-ai-portfolio-425i.vercel.app/images/todoapp-poster.jpg" alt="TodoApp Tarefas" width="100%"/>
+      <a href="https://github.com/samarapalomalr/astrofisicaAI">
+        <img src="https://data-ai-portfolio-425i.vercel.app/images/astrofisica-poster.jpg" alt="AstrofísicaAI" width="100%"/>
       </a>
-      <h3><a href="https://github.com/samarapalomalr/todoapp-tarefas">TodoApp Tarefas</a></h3>
-      App de tarefas para Android com <b>IA no próprio celular</b>: um Naive Bayes aprende com o seu histórico e estima a chance de você concluir cada tarefa. Calendário, metas, painel de progresso e tema escuro.
+      <h3><a href="https://github.com/samarapalomalr/astrofisicaAI">AstrofísicaAI</a></h3>
+      Assistente de astrofísica com <b>IA generativa</b>, nascido da minha IC no Observatório Nacional. Responde perguntas de astronomia e, sobre estrelas de bário, busca em artigos científicos e <b>cita a fonte</b> de cada informação. Avaliado com 40 perguntas.
       <br/><br/>
-      <code>Flutter</code> <code>Dart</code> <code>SQLite</code> <code>Naive Bayes</code>
+      <code>Gemini</code> <code>RAG</code> <code>Busca híbrida</code> <code>FastAPI</code>
+      <br/><br/>
+      <a href="https://astrofisica-ai.onrender.com">▶ Testar online</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/samarapalomalr/ModeraAI">
-        <img src="https://data-ai-portfolio-425i.vercel.app/images/moderaai-poster.jpg" alt="ModeraAI" width="100%"/>
+      <a href="https://github.com/samarapalomalr/sabatina">
+        <img src="https://data-ai-portfolio-425i.vercel.app/images/sabatina-poster.jpg" alt="Sabatina" width="100%"/>
       </a>
-      <h3><a href="https://github.com/samarapalomalr/ModeraAI">ModeraAI</a></h3>
-      Auditor de conteúdo com <b>IA multimodal</b>: cole o link de um post e receba um laudo com nível de risco, índice de toxicidade e comentários ofensivos em destaque, exportável em PDF.
+      <h3><a href="https://github.com/samarapalomalr/sabatina">Sabatina</a></h3>
+      Entrevistador técnico <b>por voz</b> para vagas de Computação e IA. Perguntas a partir da vaga e do currículo, aprofundamento quando a resposta fica incompleta e relatório com nota por competência e <b>trechos literais</b> do que você disse.
       <br/><br/>
-      <code>React</code> <code>FastAPI</code> <code>Gemini</code> <code>Apify</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/samarapalomalr/patrimonio-ia">
-        <img src="https://data-ai-portfolio-425i.vercel.app/images/patrimonio-poster.jpg" alt="IA Patrimônio" width="100%"/>
-      </a>
-      <h3><a href="https://github.com/samarapalomalr/patrimonio-ia">IA Patrimônio</a></h3>
-      Iniciação Científica PIBITI/CNPq: app que reconhece elementos de edificações históricas de Ouro Preto pela câmera. <b>94,2% de acerto</b> nos testes de campo, com modelos de Deep Learning embarcados.
+      <code>Gemini (áudio)</code> <code>FastAPI</code> <code>React</code> <code>Docker</code>
       <br/><br/>
-      <code>Flutter</code> <code>TensorFlow Lite</code> <code>Edge Impulse</code> <code>Deep Learning</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/samarapalomalr/planejador-academico">
-        <img src="https://data-ai-portfolio-425i.vercel.app/images/planejador-poster.jpg" alt="Planejador Acadêmico" width="100%"/>
-      </a>
-      <h3><a href="https://github.com/samarapalomalr/planejador-academico">Planejador Acadêmico</a></h3>
-      Sistema web feito em equipe (Scrum) para montar a grade do semestre sem choque de horários e respeitando pré-requisitos, com progresso do curso e importação do histórico em PDF.
-      <br/><br/>
-      <code>React</code> <code>TypeScript</code> <code>C++ / Crow</code> <code>Firebase</code>
+      <a href="https://sabatina.onrender.com">▶ Testar online</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/samarapalomalr/movierecommender">
-        <img src="https://data-ai-portfolio-425i.vercel.app/images/movie-poster.jpg" alt="Movie Recommendation System" width="100%"/>
+      <a href="https://github.com/samarapalomalr/plateia">
+        <img src="https://data-ai-portfolio-425i.vercel.app/images/plateia-poster.jpg" alt="Plateia" width="100%"/>
       </a>
-      <h3><a href="https://github.com/samarapalomalr/movierecommender">Movie Recommendation System</a></h3>
-      Recomendação de filmes com <b>filtragem colaborativa</b> (User-KNN e Item-KNN) no MovieLens, com explicações e pôsteres via TMDB. O User-KNN acerta <b>66% mais</b> que o baseline.
+      <h3><a href="https://github.com/samarapalomalr/plateia">Plateia</a></h3>
+      Treino <b>por voz</b> de rodas de conversa, apresentações, seminários e debates, em português, inglês ou espanhol. Participantes de IA com <b>vozes neurais</b> reagem ao que você diz e leem os seus slides; a fluência é medida sem IA.
       <br/><br/>
-      <code>Python</code> <code>SciPy</code> <code>Pandas</code> <code>Streamlit</code>
+      <code>Gemini</code> <code>Kokoro</code> <code>React</code> <code>PostgreSQL</code>
+      <br/><br/>
+      <a href="https://plateia.onrender.com">▶ Testar online</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/samarapalomalr/prosa">
+        <img src="https://data-ai-portfolio-425i.vercel.app/images/prosa-poster.jpg" alt="Prosa" width="100%"/>
+      </a>
+      <h3><a href="https://github.com/samarapalomalr/prosa">Prosa</a></h3>
+      Plataforma para praticar <b>inglês conversando</b> com uma tutora de IA em 8 situações reais. Cada frase volta corrigida, com a explicação em português, e os erros entram numa <b>revisão espaçada</b>. Teste de nível do A1 ao C1.
+      <br/><br/>
+      <code>Gemini</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Web Speech</code>
+      <br/><br/>
+      <a href="https://prosa-69ee.onrender.com">▶ Testar online</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/samarapalomalr/astralmood">
+        <img src="https://data-ai-portfolio-425i.vercel.app/images/astralmood-poster.jpg" alt="AstralMood" width="100%"/>
+      </a>
+      <h3><a href="https://github.com/samarapalomalr/astralmood">AstralMood</a></h3>
+      Chat de astrologia e tarô com <b>IA generativa</b>. O modelo interpreta, mas as posições dos planetas vêm de <b>efemérides que implementei do zero</b>, com erro menor que 0,1°. Mapa natal, sinastria, céu do dia e tarô de 78 cartas.
+      <br/><br/>
+      <code>Gemini</code> <code>Function Calling</code> <code>React</code> <code>FastAPI</code>
+      <br/><br/>
+      <a href="https://astralmood.onrender.com">▶ Testar online</a>
     </td>
     <td width="50%" valign="top">
       <h3>📂 Outros projetos</h3>
       <ul>
-        <li><a href="https://github.com/samarapalomalr/termo-java"><b>TERMO em Java</b></a>: o Wordle em português, feito em Java Swing</li>
-        <li><a href="https://github.com/samarapalomalr/SpaceShipTitanic"><b>Spaceship Titanic</b></a>: solução para a competição do Kaggle</li>
+        <li><a href="https://github.com/samarapalomalr/patrimonio-ia"><b>IA Patrimônio</b></a>: app de IC que reconhece elementos de edificações históricas de Ouro Preto pela câmera (94,2% de acerto em campo)</li>
+        <li><a href="https://github.com/samarapalomalr/ModeraAI"><b>ModeraAI</b></a>: auditor de conteúdo com IA multimodal</li>
+        <li><a href="https://github.com/samarapalomalr/mini-llm-escala-pt"><b>Leis de Escala de Mini-LLMs</b></a>: 19 modelos de linguagem treinados do zero em português</li>
+        <li><a href="https://github.com/samarapalomalr/todoapp-tarefas"><b>TodoApp Tarefas</b></a>: app Android com IA no próprio celular</li>
+        <li><a href="https://github.com/samarapalomalr/movierecommender"><b>Movie Recommendation System</b></a>: filtragem colaborativa no MovieLens</li>
+        <li><a href="https://github.com/samarapalomalr/planejador-academico"><b>Planejador Acadêmico</b></a>: sistema web feito em equipe, com Scrum</li>
+        <li><a href="https://github.com/samarapalomalr/pointread"><b>PointRead</b></a>: leitor de PDF que pronuncia o trecho sob o mouse</li>
         <li><a href="https://github.com/samarapalomalr/modern-data-platform-pipeline"><b>Modern Data Platform</b></a>: pipeline de dados ponta a ponta</li>
-        <li><b>PointRead</b>: leitor de PDF que pronuncia o trecho apontado com a mão</li>
+        <li><a href="https://github.com/samarapalomalr/termo-java"><b>TERMO em Java</b></a>: o Wordle em português, em Java Swing</li>
+        <li><a href="https://github.com/samarapalomalr/SpaceShipTitanic"><b>Spaceship Titanic</b></a>: solução para a competição do Kaggle</li>
       </ul>
       <p align="center">
         <a href="https://data-ai-portfolio-425i.vercel.app"><img src="https://img.shields.io/badge/Ver_todos_no_portf%C3%B3lio-7F00FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
@@ -153,5 +169,4 @@ Oi! Sou a **Samara Paloma Ribeiro**, estudante de **Ciência da Computação** n
 <h1 align="center">👾 👩🏽‍💻 👾</h1>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E100FF,50:B13CFF,100:7F00FF&height=120&section=footer" width="100%"/>
-
 
